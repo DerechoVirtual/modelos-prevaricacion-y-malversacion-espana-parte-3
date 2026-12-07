@@ -1,0 +1,28 @@
+{
+  "name": "modelos-prevaricacion-y-malversacion-espana-parte-3",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Delitos contra la Administración pública y de justicia: 27 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (malversación, prevaricación, fraude, enriquecimiento ilícito, urbanismo, falso testimonio, denuncia falsa, diputados y senadores). Parte 3 de 3: escritos de acusación, escritos de defensa, solicitudes y escritos de trámite. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "modelos-prevaricacion-y-malversacion-espana-parte-3",
+      "source": "./",
+      "description": "Delitos contra la Administración pública y de justicia: 27 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (malversación, prevaricación, fraude, enriquecimiento ilícito, urbanismo, falso testimonio, denuncia falsa, diputados y senadores). Parte 3 de 3: escritos de acusación, escritos de defensa, solicitudes y escritos de trámite. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "administracion-publica-y-justicia"
+      ]
+    }
+  ]
+}
